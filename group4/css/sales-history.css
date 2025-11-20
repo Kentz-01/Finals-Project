@@ -7,7 +7,7 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background-image: url('../includes/sales-history-background.jpg');
+  background-image: url('../img/sales-history-background.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
