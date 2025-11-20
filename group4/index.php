@@ -144,7 +144,6 @@ $total = $subtotal;
 
             $result = $conn->query($sql);
             ?>
-
             <form method="GET" class="search-filter-bar">
                 <div class="menu-header">
                     <input type="text" name="search" value="<?= htmlspecialchars($search) ?>" placeholder="Search product name or price...">

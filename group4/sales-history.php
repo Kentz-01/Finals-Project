@@ -19,7 +19,7 @@ $res = $conn->query("SELECT * FROM sales ORDER BY id DESC");
 <body>
 
     <div class="headerbar">
-        <h1 class="heads">Pastelaria Portuguesa</h1>
+        <h1 class="heads">History</h1>
     </div>
     <!-- SIDEBAR MENU -->
     <input type="checkbox" id="menu-toggle" hidden>

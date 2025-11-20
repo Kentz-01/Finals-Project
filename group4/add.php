@@ -50,7 +50,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <body>
     <div class="headerbar">
-        <h1 class="heads">Pastelaria Portuguesa Add Products</h1>
+        <h1 class="heads">Add Products</h1>
         
     </div>
     <!-- SIDEBAR MENU -->

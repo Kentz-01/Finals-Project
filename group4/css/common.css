@@ -144,7 +144,7 @@ body {
   width: 70%;
   padding: 10px;
   border: 1px solid #ccc;
-  border-radius: 35px;
+  border-radius: 10px;
 }
 
 .menu-header button {
@@ -153,9 +153,9 @@ body {
   font-size: 15px;
   padding: 10px;
   border: none;
-  background: #007bff;
-  color: #fff;
-  border-radius: 35px;
+  background: #ffffff;
+  color: #000000;
+  border-radius: 10px;
   cursor: pointer;
   transition: 0.6s ease;
 }
@@ -167,9 +167,9 @@ body {
   font-size: 15px;
   padding: 10px;
   border: none;
-  background: #6c757d;
-  color: #fff;
-  border-radius: 35px;
+  background: #ffffff;
+  color: #000000;
+  border-radius: 10px;
   cursor: pointer;
   text-align: center;
   text-decoration: none;
@@ -178,10 +178,12 @@ body {
 
 .menu-header a:hover {
   background: #850505;
+  color: white;
 }
 
 .menu-header button:hover {
   background: #0056b3;
+  color: white;
 }
 
 .categories {
@@ -191,19 +193,19 @@ body {
 }
 
 .category {
-  background: #ddd;
+  background: #494949;
   border: none;
   padding: 8px 14px;
   border-radius: 6px;
   cursor: pointer;
   text-decoration: none;
-  color: #000;
+  color: #ffffff;
   transition: 0.6s ease;
 }
 
 .category.active {
-  background: #007bff;
-  color: #fff;
+  background: #ffcc00;
+  color: #000000;
 }
 
 .category:hover {
@@ -221,7 +223,7 @@ body {
 }
 
 .product {
-  background: #fff;
+  background: #ffffff;
   padding: 10px;
   border-radius: 8px;
   text-align: center;

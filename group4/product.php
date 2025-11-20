@@ -101,7 +101,7 @@ if (isset($_GET['id'])) {
 
 <body>
     <div class="headerbar">
-        <h1 class="heads">Pastelaria Portuguesa - Stock Management</h1>
+        <h1 class="heads">Products</h1>
     </div>
     <!-- SIDEBAR NENU -->
     <input type="checkbox" id="menu-toggle" hidden>
@@ -158,8 +158,8 @@ if (isset($_GET['id'])) {
         <?php endif; ?>
 
         <form method="POST">
-            <button type="submit" name="delete_selected" class="btn btn-delete" style="margin-bottom:8px;">Delete Selected</button>
-            <a href="add.php" class="btn btn-add" style="margin-left:8px; margin-bottom:8px; display:inline-block;">Add Products</a>
+            <button type="submit" name="delete_selected" class="btn btn-delete">Delete Selected</button>
+            <a href="add.php" class="btn btn-add">Add Products</a>
             <table>
                 <thead>
                     <tr>
